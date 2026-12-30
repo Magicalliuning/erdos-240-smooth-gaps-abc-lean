@@ -1,2 +1,4 @@
-import Erdos240SmoothGaps.Upstream
-import Erdos240SmoothGaps.SmoothGaps
+module
+
+public import Erdos240SmoothGaps.Upstream
+public import Erdos240SmoothGaps.SmoothGaps

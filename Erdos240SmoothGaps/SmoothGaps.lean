@@ -1,7 +1,9 @@
-import Erdos240SmoothGaps.Upstream
-import Mathlib.Data.Nat.Nth
-import Mathlib.Data.Nat.Factorization.Basic
-import Mathlib.Order.Filter.AtTopBot.Basic
+module
+
+public import Erdos240SmoothGaps.Upstream
+public import Mathlib.Data.Nat.Nth
+public import Mathlib.Data.Nat.Factorization.Basic
+public import Mathlib.Order.Filter.AtTopBot.Basic
 
 /-!
 # Pólya's Smooth-Number Gap Theorem (`Erdos240.erdos_240.variants.finite`) via `abc`
@@ -13,6 +15,9 @@ integer all of whose prime factors belong to `P`, we have
 `Tendsto (fun i ↦ a P (i + 1) - a P i) atTop atTop`,
 and in fact an explicit power lower bound `(a P i : ℝ) ≤ C * ((a P (i + 1) - a P i : ℕ) : ℝ) ^ (3 / 2)`.
 -/
+
+
+@[expose] public section
 
 namespace Erdos240SmoothGaps
 
@@ -178,3 +183,4 @@ theorem erdos_240_variants_finite (hAbc : AbcStatement)
   linarith
 
 end Erdos240SmoothGaps
+end
