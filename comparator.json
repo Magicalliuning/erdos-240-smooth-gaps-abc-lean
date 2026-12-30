@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Erdos240SmoothGaps.Upstream",
+  "solution_module": "Erdos240SmoothGaps",
+  "theorem_names": [
+    "Erdos240SmoothGaps.smooth_gap_power_lower_bound",
+    "Erdos240SmoothGaps.erdos_240_variants_finite"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}
